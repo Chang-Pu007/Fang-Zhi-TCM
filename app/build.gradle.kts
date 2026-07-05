@@ -14,8 +14,8 @@ android {
         applicationId = "com.tcm.casebook"
         minSdk = 24
         targetSdk = 34
-        versionCode = 50
-        versionName = "2.8.1.4"
+        versionCode = 51
+        versionName = "2.8.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
