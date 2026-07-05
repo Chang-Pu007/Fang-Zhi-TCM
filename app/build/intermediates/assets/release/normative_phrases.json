@@ -1,0 +1,197 @@
+{
+  "items": [
+    {
+      "triggerText": "头痛",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "头痛连及项背，恶风畏寒，遇风加重", "source": "《中医诊断学》"},
+        {"text": "头痛而胀，甚则头胀如裂，发热恶风", "source": "《中医诊断学》"},
+        {"text": "头痛隐隐，时时昏晕，心悸失眠，面色少华", "source": "《中医内科学》"},
+        {"text": "头痛如裹，肢体困重，胸闷纳呆，小便不利", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "失眠",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "不易入睡，多梦易醒，心悸健忘，神疲食少", "source": "《中医内科学》"},
+        {"text": "心烦不寐，入睡困难，心悸多梦，伴头晕耳鸣", "source": "《中医内科学》"},
+        {"text": "入睡困难，急躁易怒，目赤口苦，小便黄赤", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "胃脘痛",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "胃脘胀痛，痛连两胁，嗳气频作，善太息", "source": "《中医内科学》"},
+        {"text": "胃脘隐痛，喜温喜按，空腹痛甚，得食则缓", "source": "《中医内科学》"},
+        {"text": "胃脘灼痛，口干口苦，纳呆嘈杂，大便干结", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "便秘",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "大便干结，腹胀腹痛，面红身热，口干口臭", "source": "《中医内科学》"},
+        {"text": "大便艰涩，腹痛拘急，胀满拒按，手足不温", "source": "《中医内科学》"},
+        {"text": "粪便并不干硬，虽有便意，但排便困难", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "发热",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "恶寒发热，头身疼痛，无汗或有汗，鼻塞流涕", "source": "《中医诊断学》"},
+        {"text": "身热不扬，午后热甚，头身困重，胸闷呕恶", "source": "《中医诊断学》"},
+        {"text": "午后或夜间潮热，手足心热，颧红盗汗", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "咳嗽",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "咳嗽声重，气急咽痒，咳痰稀薄色白", "source": "《中医内科学》"},
+        {"text": "咳嗽频剧，气粗或咳声嘶哑，痰黏稠或黄", "source": "《中医内科学》"},
+        {"text": "干咳无痰，或痰少而黏，不易咳出，口鼻干燥", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "眩晕",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "眩晕耳鸣，头目胀痛，口苦，遇烦劳郁怒加重", "source": "《中医内科学》"},
+        {"text": "眩晕动则加剧，劳累即发，面色晄白，神疲乏力", "source": "《中医内科学》"},
+        {"text": "眩晕头重如裹，胸闷恶心，少食多寐", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "腰痛",
+      "category": "chief_complaint",
+      "suggestions": [
+        {"text": "腰部冷痛重着，转侧不利，逐渐加重，遇阴雨天加重", "source": "《中医内科学》"},
+        {"text": "腰部酸软疼痛，喜按喜揉，腿膝无力，遇劳更甚", "source": "《中医内科学》"},
+        {"text": "腰痛如刺，痛有定处，日轻夜重，轻者俯仰不便", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "舌淡",
+      "category": "inspection",
+      "suggestions": [
+        {"text": "舌质淡白，苔薄白，多为气血两虚或阳虚", "source": "《中医诊断学》"},
+        {"text": "舌淡而苔白滑，多属阳虚水泛", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "舌红",
+      "category": "inspection",
+      "suggestions": [
+        {"text": "舌质红，苔薄黄，多为热证或阴虚火旺", "source": "《中医诊断学》"},
+        {"text": "舌红绛少苔或无苔，多属阴虚火旺", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "苔白",
+      "category": "inspection",
+      "suggestions": [
+        {"text": "苔薄白而润，多为表证或寒证初期", "source": "《中医诊断学》"},
+        {"text": "苔白厚腻，多为寒湿、痰饮内停", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "苔黄",
+      "category": "inspection",
+      "suggestions": [
+        {"text": "苔薄黄，多为表证入里化热", "source": "《中医诊断学》"},
+        {"text": "苔黄厚腻，多为湿热、痰热内蕴", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "脉浮",
+      "category": "palpation",
+      "suggestions": [
+        {"text": "脉浮而有力，多为表实证；浮而无力，多为表虚证", "source": "《中医诊断学》"},
+        {"text": "脉浮紧，主风寒表证；脉浮数，主风热表证", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "脉沉",
+      "category": "palpation",
+      "suggestions": [
+        {"text": "脉沉而有力，主里实证；沉而无力，主里虚证", "source": "《中医诊断学》"},
+        {"text": "脉沉细，多为里虚或气血两虚", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "脉弦",
+      "category": "palpation",
+      "suggestions": [
+        {"text": "脉弦主肝胆病、疼痛、痰饮，亦见于虚劳", "source": "《中医诊断学》"},
+        {"text": "弦而有力，多为肝气郁结或肝火亢盛", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "脉细",
+      "category": "palpation",
+      "suggestions": [
+        {"text": "脉细主气血两虚、湿邪为病", "source": "《中医诊断学》"},
+        {"text": "脉细数，多为阴虚内热", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "肝郁",
+      "category": "syndrome",
+      "suggestions": [
+        {"text": "情志抑郁，胸胁胀痛，善太息，月经不调，苔薄白，脉弦", "source": "《中医诊断学》"},
+        {"text": "肝气郁结，横逆犯胃，则胃脘胀痛、嗳气频作", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "脾虚",
+      "category": "syndrome",
+      "suggestions": [
+        {"text": "食少纳呆，腹胀便溏，神疲乏力，面色萎黄，舌淡苔白，脉缓弱", "source": "《中医诊断学》"},
+        {"text": "脾失健运，水湿内停，可见肢体浮肿、痰饮内聚", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "肾虚",
+      "category": "syndrome",
+      "suggestions": [
+        {"text": "腰膝酸软，头晕耳鸣，神疲乏力，舌淡苔白，脉沉细", "source": "《中医诊断学》"},
+        {"text": "肾阳虚则畏寒肢冷、小便清长；肾阴虚则五心烦热、盗汗遗精", "source": "《中医诊断学》"}
+      ]
+    },
+    {
+      "triggerText": "气虚",
+      "category": "syndrome",
+      "suggestions": [
+        {"text": "神疲乏力，少气懒言，自汗，活动后加重，舌淡苔白，脉虚无力", "source": "《中医诊断学》"},
+        {"text": "气虚推动无力，可见头晕目眩、心悸失眠", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "血虚",
+      "category": "syndrome",
+      "suggestions": [
+        {"text": "面色苍白或萎黄，唇甲色淡，头晕眼花，心悸失眠，舌淡脉细", "source": "《中医诊断学》"},
+        {"text": "血虚不能濡养筋脉，可见手足麻木、关节拘急", "source": "《中医内科学》"}
+      ]
+    },
+    {
+      "triggerText": "活血化瘀",
+      "category": "prescription",
+      "suggestions": [
+        {"text": "桃仁、红花、当归、川芎、赤芍、丹参，活血祛瘀止痛", "source": "《方剂学》"},
+        {"text": "血府逐瘀汤：当归、生地黄、桃仁、红花、枳壳、赤芍、柴胡、甘草、桔梗、川芎、牛膝", "source": "《医林改错》"}
+      ]
+    },
+    {
+      "triggerText": "疏肝健脾",
+      "category": "prescription",
+      "suggestions": [
+        {"text": "逍遥散：柴胡、当归、白芍、白术、茯苓、炙甘草、薄荷、生姜", "source": "《太平惠民和剂局方》"},
+        {"text": "痛泻要方：白术、白芍、陈皮、防风，补脾柔肝，祛湿止泻", "source": "《丹溪心法》"}
+      ]
+    }
+  ]
+}

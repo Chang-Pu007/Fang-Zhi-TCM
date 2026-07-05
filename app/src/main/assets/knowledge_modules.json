@@ -1,0 +1,16 @@
+{
+  "items": [
+    {"name": "名家医案", "iconName": "case", "category": "famous_case", "sortOrder": 1},
+    {"name": "个人医案", "iconName": "cases", "category": "personal_case", "sortOrder": 2},
+    {"name": "经典医书", "iconName": "book", "category": "book", "sortOrder": 3},
+    {"name": "药", "iconName": "herb", "category": "herb", "sortOrder": 4},
+    {"name": "方", "iconName": "formula", "category": "formula", "sortOrder": 5},
+    {"name": "经络腧穴", "iconName": "meridian", "category": "meridian", "sortOrder": 6},
+    {"name": "中成药", "iconName": "patent", "category": "patent", "sortOrder": 7},
+    {"name": "五运六气", "iconName": "wuyun", "category": "wuyun", "sortOrder": 8},
+    {"name": "董氏奇穴", "iconName": "dongshi", "category": "dongshi", "sortOrder": 9},
+    {"name": "食材药膳", "iconName": "food", "category": "food", "sortOrder": 10},
+    {"name": "计量转换", "iconName": "convert", "category": "convert", "sortOrder": 11},
+    {"name": "舌诊", "iconName": "tongue", "category": "tongue", "sortOrder": 12}
+  ]
+}
