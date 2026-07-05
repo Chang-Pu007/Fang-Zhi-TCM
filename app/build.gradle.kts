@@ -23,12 +23,16 @@ android {
         }
     }
 
+    val localProps = java.util.Properties().apply {
+        val localFile = rootProject.file("local.properties")
+        if (localFile.exists()) load(localFile.inputStream())
+    }
     signingConfigs {
         create("release") {
             storeFile = file("release.keystore")
-            storePassword = "casebook"
-            keyAlias = "casebook"
-            keyPassword = "casebook"
+            storePassword = localProps.getProperty("STORE_PASSWORD", "casebook")
+            keyAlias = localProps.getProperty("KEY_ALIAS", "casebook")
+            keyPassword = localProps.getProperty("KEY_PASSWORD", "casebook")
             enableV1Signing = true
             enableV2Signing = true
         }

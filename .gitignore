@@ -23,3 +23,14 @@ app/release/
 captures/
 .externalNativeBuild/
 .cxx/
+
+# Sensitive files
+app/release.keystore
+app/src/main/java/com/tcm/casebook/data/supabase/SupabaseClientManager.kt
+
+# Database / SQL
+*.db
+*.sql
+
+# Proxy config (may contain internal network info)
+gradle.properties
